@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Neon Arcade — Jatin Priyadarshi</title>
+
+    <meta
+        name="description"
+        content="Neon Arcade — Modern browser games designed by Jatin Priyadarshi."
+    >
+
+    <link
+        rel="stylesheet"
+        href="./style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="brand">
+
+            <span class="brand-icon">
+                N
+            </span>
+
+            <div>
+
+                <strong>
+                    NEON
+                </strong>
+
+                <small>
+                    ARCADE
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="nav-status">
+
+            <span class="status-dot"></span>
+
+            ONLINE
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+
+        <!-- ================= HOME ================= -->
+
+        <section
+            id="homeScreen"
+            class="home-screen"
+        >
+
+            <div class="hero">
+
+                <div class="hero-label">
+                    01 / GAME HUB
+                </div>
+
+
+                <h1>
+
+                    PLAY
+
+                    <span>
+                        WITHOUT
+                    </span>
+
+                    LIMITS.
+
+                </h1>
+
+
+                <p>
+                    Fast, simple and addictive
+                    browser games.
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= GAMES ================= -->
+
+            <section
+                class="games-section"
+            >
+
+                <div class="section-head">
+
+                    <div>
+
+                        <span class="section-label">
+                            SELECT GAME
+                        </span>
+
+
+                        <h2>
+                            ARCADE
+                        </h2>
+
+                    </div>
+
+
+                    <div class="game-count">
+
+                        <span id="gameCount">
+                            0
+                        </span>
+
+                        GAMES
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="gameGrid"
+                    class="game-grid"
+                >
+
+                    <!-- Games will be added by app.js -->
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+
+        <!-- ================= GAME SCREEN ================= -->
+
+        <section
+            id="gameScreen"
+            class="game-screen"
+        >
+
+
+            <!-- GAME TOP BAR -->
+
+            <div class="game-topbar">
+
+
+                <button
+                    id="backButton"
+                    class="control-button"
+                    type="button"
+                >
+                    ← BACK
+                </button>
+
+
+
+                <div class="playing-title">
+
+                    <span>
+                        NOW PLAYING
+                    </span>
+
+
+                    <strong id="gameTitle">
+                        GAME
+                    </strong>
+
+                </div>
+
+
+
+                <div class="game-score">
+
+                    <small>
+                        SCORE
+                    </small>
+
+
+                    <strong id="scoreDisplay">
+                        0
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- GAME CONTROLS -->
+
+            <div class="mode-bar">
+
+
+                <button
+                    id="player1Button"
+                    class="mode-button active"
+                    type="button"
+                >
+                    1 PLAYER
+                </button>
+
+
+
+                <button
+                    id="player2Button"
+                    class="mode-button"
+                    type="button"
+                >
+                    2 PLAYERS
+                </button>
+
+
+
+                <button
+                    id="pauseButton"
+                    class="mode-button"
+                    type="button"
+                >
+                    Ⅱ PAUSE
+                </button>
+
+
+
+                <button
+                    id="restartButton"
+                    class="mode-button"
+                    type="button"
+                >
+                    ↻ RESTART
+                </button>
+
+
+            </div>
+
+
+
+            <!-- GAME AREA -->
+
+            <div
+                id="gameContainer"
+                class="game-container"
+            >
+
+                <!-- Selected game loads here -->
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+
+        <span>
+            © 2026 NEON ARCADE
+        </span>
+
+
+        <span>
+            DESIGN BY JATIN PRIYADARSHI
+        </span>
+
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script
+        type="module"
+        src="./app.js"
+    ></script>
+
+
+</body>
+
+</html>
